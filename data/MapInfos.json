@@ -1,0 +1,68 @@
+[
+    null,
+    {
+        "id": 1,
+        "expanded": false,
+        "name": "オフィス",
+        "order": 1,
+        "parentId": 0,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 615.3333333333334
+    },
+    {
+        "id": 2,
+        "expanded": true,
+        "name": "街中",
+        "order": 2,
+        "parentId": 0,
+        "scrollX": 1092,
+        "scrollY": 1175.3333333333333
+    },
+    {
+        "id": 3,
+        "expanded": true,
+        "name": "風俗ビル",
+        "order": 4,
+        "parentId": 2,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 615.3333333333334
+    },
+    {
+        "id": 4,
+        "expanded": false,
+        "name": "ワンルーム",
+        "order": 3,
+        "parentId": 2,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 615.3333333333334
+    },
+    {
+        "id": 5,
+        "expanded": true,
+        "name": "酒場",
+        "order": 5,
+        "parentId": 2,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 615.3333333333334,
+        "quick": false
+    },
+    {
+        "id": 6,
+        "expanded": false,
+        "name": "OP",
+        "order": 6,
+        "parentId": 0,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 615.3333333333334,
+        "quick": false
+    },
+    {
+        "id": 7,
+        "expanded": false,
+        "name": "回想部屋",
+        "order": 7,
+        "parentId": 0,
+        "scrollX": 1081.3333333333333,
+        "scrollY": 615.3333333333334
+    }
+]
