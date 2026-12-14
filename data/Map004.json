@@ -1026,15 +1026,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]はぁ...今日も疲れたな..."
-                            ]
+                                "\\FF[58]Haa... I'm tired again today..."
+                            ],
+                            "_original": "\\FF[58]はぁ...今日も疲れたな..."
                         },
                         {
                             "code": 101,
@@ -1044,72 +1046,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]今日はあの子、いるのかなぁ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お話しできればいいんだけど..."
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                1,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\FF[54]こっちに来てから少しして、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっと息抜きに始めたチャットアプリ"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\FF[54]そこで知り合った男の子がなんだかかわいくて..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "話してるだけで癒されちゃう...♥"
-                            ]
+                                "\\FF[58]I wonder if he's on today. It'd be nice to talk to him..."
+                            ],
+                            "_original": "\\FF[58]今日はあの子、いるのかなぁ\nお話しできればいいんだけど..."
                         },
                         {
                             "code": 101,
@@ -1119,22 +1066,57 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[54]ネットだから触られたりすることもないし、"
-                            ]
+                                "\\FF[54]I started using this chat app a little while after I got\nhere, just to unwind."
+                            ],
+                            "_original": "\\FF[54]こっちに来てから少しして、\nちょっと息抜きに始めたチャットアプリ"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここでならスムーズにお話しできるから安心する♥"
-                            ]
+                                "\\FF[54]The guy I met on there is kind of adorable... Just talking\nto him makes me feel better...♥"
+                            ],
+                            "_original": "\\FF[54]そこで知り合った男の子がなんだかかわいくて...\n話してるだけで癒されちゃう...♥"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                1,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\FF[54]It's online, so nobody can touch me or anything. I can talk\nwithout getting all flustered here. It's a relief♥"
+                            ],
+                            "_original": "\\FF[54]ネットだから触られたりすることもないし、\nここでならスムーズにお話しできるから安心する♥"
                         },
                         {
                             "code": 250,
@@ -1172,15 +1154,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]もしもしセラお姉ちゃん？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "聞こえる？"
-                            ]
+                                "\\FF[53]Hello, Sera-onee-chan? Can you hear me?"
+                            ],
+                            "_original": "\\FF[53]もしもしセラお姉ちゃん？\n聞こえる？"
                         },
                         {
                             "code": 101,
@@ -1190,22 +1166,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]うん聞こえてるよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "こんばんは！"
-                            ]
+                                "\\FF[53]Yep, I can hear you! Good evening!"
+                            ],
+                            "_original": "\\FF[53]うん聞こえてるよ！\nこんばんは！"
                         },
                         {
                             "code": 101,
@@ -1222,15 +1193,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]よかった！今日もお仕事終わり？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お疲れ様！"
-                            ]
+                                "\\FF[53]Good! Just got off work again? Hope it wasn't too rough!"
+                            ],
+                            "_original": "\\FF[53]よかった！今日もお仕事終わり？\nお疲れ様！"
                         },
                         {
                             "code": 101,
@@ -1240,22 +1205,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]うんありがとうね♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "君は何してたの？"
-                            ]
+                                "\\FF[53]Yeah, thanks♥ What were you up to?"
+                            ],
+                            "_original": "\\FF[53]うんありがとうね♥\n君は何してたの？"
                         },
                         {
                             "code": 101,
@@ -1265,22 +1225,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[91]こんな風におしゃべりするのが最近の癒し..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "みんなこの子みたいに可愛かったらいいのになぁ..."
-                            ]
+                                "\\FF[91]These little chats have been my favorite way to unwind\nlately... I wish everyone was as cute as him..."
+                            ],
+                            "_original": "\\FF[91]こんな風におしゃべりするのが最近の癒し...\nみんなこの子みたいに可愛かったらいいのになぁ..."
                         },
                         {
                             "code": 101,
@@ -1297,15 +1252,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[91]ねぇセラお姉ちゃん...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとお願いがあるんだけど..."
-                            ]
+                                "\\FF[91]Hey, Sera-onee-chan...? Can I ask you a favor...?"
+                            ],
+                            "_original": "\\FF[91]ねぇセラお姉ちゃん...？\nちょっとお願いがあるんだけど..."
                         },
                         {
                             "code": 101,
@@ -1322,8 +1271,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]うん？どうしたの？"
-                            ]
+                                "\\FF[53]Hm? What's up?"
+                            ],
+                            "_original": "\\FF[53]うん？どうしたの？"
                         },
                         {
                             "code": 101,
@@ -1340,28 +1290,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]ちょっと恥ずかしいお願いなんだけど..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "聞いてくれる？"
-                            ]
+                                "\\FF[53]It's kind of embarrassing to ask... Will you hear me out?"
+                            ],
+                            "_original": "\\FF[53]ちょっと恥ずかしいお願いなんだけど...\n聞いてくれる？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "聞いてあげる",
-                                    "今は断る"
+                                    "Hear him out",
+                                    "Decline for now"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "聞いてあげる",
+                                "今は断る"
                             ]
                         },
                         {
@@ -1387,15 +1335,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[53]うん大丈夫だよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "どうしたの？"
-                            ]
+                                "\\FF[53]Yeah, of course! What is it?"
+                            ],
+                            "_original": "\\FF[53]うん大丈夫だよ！\nどうしたの？"
                         },
                         {
                             "code": 101,
@@ -1412,15 +1354,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[53]そ、その..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "お、お姉ちゃんの...えっと..."
-                            ]
+                                "\\FF[53]W-Well... Y-Your... um..."
+                            ],
+                            "_original": "\\FF[53]そ、その...\nお、お姉ちゃんの...えっと..."
                         },
                         {
                             "code": 101,
@@ -1430,22 +1366,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[91]なんだろ？遠慮なくいってね！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "私にできることなら何でもしてあげるよ！"
-                            ]
+                                "\\FF[91]What could it be? Don't be shy! If it's something I can do,\nI'll do it for you!"
+                            ],
+                            "_original": "\\FF[91]なんだろ？遠慮なくいってね！\n私にできることなら何でもしてあげるよ！"
                         },
                         {
                             "code": 101,
@@ -1462,15 +1393,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[91]ほ、ほんと？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それじゃあ..."
-                            ]
+                                "\\FF[91]R-Really? In that case..."
+                            ],
+                            "_original": "\\FF[91]ほ、ほんと？\nそれじゃあ..."
                         },
                         {
                             "code": 221,
@@ -1518,22 +1443,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[54]今ちょっと残ってるお仕事しなきゃいけなくて..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "時間のかかっちゃうお願いかな？"
-                            ]
+                                "\\FF[54]I've still got a little work I need to finish right now...\nIs it something that'll take a while?"
+                            ],
+                            "_original": "\\FF[54]今ちょっと残ってるお仕事しなきゃいけなくて...\n時間のかかっちゃうお願いかな？"
                         },
                         {
                             "code": 101,
@@ -1550,15 +1470,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[54]あ、あぁそうなんだ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ううん気にしないで！お仕事頑張って！"
-                            ]
+                                "\\FF[54]O-Oh, I see! No, don't worry about it! Good luck with work!"
+                            ],
+                            "_original": "\\FF[54]あ、あぁそうなんだ！\nううん気にしないで！お仕事頑張って！"
                         },
                         {
                             "code": 250,
@@ -1587,15 +1501,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[54]...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "なんだったんだろ..."
-                            ]
+                                "\\FF[54]...? I wonder what he was going to ask..."
+                            ],
+                            "_original": "\\FF[54]...？\nなんだったんだろ..."
                         },
                         {
                             "code": 123,
@@ -1714,22 +1622,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ほ、ほんとに見せるの...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごい恥ずかしい..."
-                            ]
+                                "D-Do I really have to show you...? This is so\nembarrassing..."
+                            ],
+                            "_original": "ほ、ほんとに見せるの...？\nすっごい恥ずかしい..."
                         },
                         {
                             "code": 101,
@@ -1746,15 +1649,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お願い！！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとだけでいいから...！"
-                            ]
+                                "Please!! Just a little bit...!"
+                            ],
+                            "_original": "お願い！！\nちょっとだけでいいから...！"
                         },
                         {
                             "code": 101,
@@ -1771,15 +1668,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ちょっとだけでいいから..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "オナニーを見せて！！"
-                            ]
+                                "Just a little bit... Let me watch you masturbate!!"
+                            ],
+                            "_original": "ちょっとだけでいいから...\nオナニーを見せて！！"
                         },
                         {
                             "code": 101,
@@ -1789,22 +1680,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こ、こんなの恥ずかしすぎるよぉ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ほんとに見せなきゃダメ...？"
-                            ]
+                                "Th-This is way too embarrassing... Do I really have to show\nyou...?"
+                            ],
+                            "_original": "こ、こんなの恥ずかしすぎるよぉ...\nほんとに見せなきゃダメ...？"
                         },
                         {
                             "code": 101,
@@ -1821,15 +1707,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "何でもお願い聞いてくれるって言ったもん...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お願い！1回だけ！！！"
-                            ]
+                                "But you said you'd do anything I asked...! Please! Just this\nonce!!!"
+                            ],
+                            "_original": "何でもお願い聞いてくれるって言ったもん...！\nお願い！1回だけ！！！"
                         },
                         {
                             "code": 101,
@@ -1839,22 +1719,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うぅ...そんな風に言われると..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "わかったよぉ..."
-                            ]
+                                "Ugh...when you put it like that... Okay..."
+                            ],
+                            "_original": "うぅ...そんな風に言われると...\nわかったよぉ..."
                         },
                         {
                             "code": 231,
@@ -1887,22 +1762,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いぃっ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "んんぅ...！"
-                            ]
+                                "Eeh! Mmm...!"
+                            ],
+                            "_original": "いぃっ！\nんんぅ...！"
                         },
                         {
                             "code": 101,
@@ -1912,22 +1782,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "や、やば...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "見られてるって意識するとすごく敏感に...！"
-                            ]
+                                "O-Oh no...! Knowing you're watching makes me so\nsensitive...!"
+                            ],
+                            "_original": "や、やば...！\n見られてるって意識するとすごく敏感に...！"
                         },
                         {
                             "code": 101,
@@ -1944,15 +1809,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "す、すご...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ほんとに入っちゃってる...！"
-                            ]
+                                "W-Wow...! It's really inside you...!"
+                            ],
+                            "_original": "す、すご...！\nほんとに入っちゃってる...！"
                         },
                         {
                             "code": 101,
@@ -1962,22 +1821,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "も、もういいでしょ...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あんまりすると..."
-                            ]
+                                "Th-That's enough now, right...? If I keep going..."
+                            ],
+                            "_original": "も、もういいでしょ...？\nあんまりすると..."
                         },
                         {
                             "code": 101,
@@ -1994,15 +1848,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ！？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ま、まだもうちょっとだけ...！"
-                            ]
+                                "Huh!? J-Just a little longer...!"
+                            ],
+                            "_original": "えっ！？\nま、まだもうちょっとだけ...！"
                         },
                         {
                             "code": 101,
@@ -2012,22 +1860,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うぅぅ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ほんとに恥ずかしいんだけど..."
-                            ]
+                                "Uuugh... This is seriously embarrassing..."
+                            ],
+                            "_original": "うぅぅ...\nほんとに恥ずかしいんだけど..."
                         },
                         {
                             "code": 101,
@@ -2044,15 +1887,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ぼ、僕も触るから..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒にしたい...！！"
-                            ]
+                                "I-I'll touch myself too... I wanna do it together...!!"
+                            ],
+                            "_original": "ぼ、僕も触るから...\n一緒にしたい...！！"
                         },
                         {
                             "code": 101,
@@ -2062,22 +1899,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え、ちょっ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒にって..."
-                            ]
+                                "Huh, wait... Together...?"
+                            ],
+                            "_original": "え、ちょっ...\n一緒にって..."
                         },
                         {
                             "code": 101,
@@ -2094,8 +1926,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ...はぁ...！"
-                            ]
+                                "Hah...hah...!"
+                            ],
+                            "_original": "はぁ...はぁ...！"
                         },
                         {
                             "code": 101,
@@ -2105,22 +1938,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すご...この子すっごく興奮してる..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そんなの見せられちゃったら..."
-                            ]
+                                "Wow...he's so turned on... If he lets me see him like\nthat..."
+                            ],
+                            "_original": "すご...この子すっごく興奮してる...\nそんなの見せられちゃったら..."
                         },
                         {
                             "code": 231,
@@ -2153,22 +1981,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ふっ....んんっ...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あぁっ！！♥"
-                            ]
+                                "Hah....mmnh...! Aah!!♥"
+                            ],
+                            "_original": "ふっ....んんっ...！\nあぁっ！！♥"
                         },
                         {
                             "code": 101,
@@ -2185,15 +2008,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お、お姉ちゃんも興奮してる...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すごい...すっごくエッチだ...！"
-                            ]
+                                "Y-You're turned on too, onee-chan...! Wow...that's so\nhot...!"
+                            ],
+                            "_original": "お、お姉ちゃんも興奮してる...！\nすごい...すっごくエッチだ...！"
                         },
                         {
                             "code": 101,
@@ -2210,15 +2027,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁはぁ...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "す、すっごい気持ちいい...！"
-                            ]
+                                "Hah, hah...! Th-That feels so good...!"
+                            ],
+                            "_original": "はぁはぁ...！\nす、すっごい気持ちいい...！"
                         },
                         {
                             "code": 101,
@@ -2228,22 +2039,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "やばい...見られて...興奮されてる..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "こんなの...ダメなのに..."
-                            ]
+                                "Oh no...he's watching me...and it's turning him on... We\nshouldn't be doing this..."
+                            ],
+                            "_original": "やばい...見られて...興奮されてる...\nこんなの...ダメなのに..."
                         },
                         {
                             "code": 101,
@@ -2253,22 +2059,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んんっ、はぁ、ん...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "んっふぅ...♥"
-                            ]
+                                "Mmh, hah, ngh...♥ Mmh, haa...♥"
+                            ],
+                            "_original": "んんっ、はぁ、ん...♥\nんっふぅ...♥"
                         },
                         {
                             "code": 101,
@@ -2285,15 +2086,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お、お姉ちゃんぼくイキそう...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もう出ちゃう...！"
-                            ]
+                                "O-Onee-chan, I think I'm gonna cum...! It's coming out...!"
+                            ],
+                            "_original": "お、お姉ちゃんぼくイキそう...！\nもう出ちゃう...！"
                         },
                         {
                             "code": 101,
@@ -2303,22 +2098,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う、うん...！私も..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私も...イくから...！♥"
-                            ]
+                                "Y-Yeah...! Me too... I'm gonna...cum too...!♥"
+                            ],
+                            "_original": "う、うん...！私も...\n私も...イくから...！♥"
                         },
                         {
                             "code": 101,
@@ -2328,22 +2118,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いくいく..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いっくぅ...♥"
-                            ]
+                                "I'm cumming, I'm cumming... I'm cu～mming...♥"
+                            ],
+                            "_original": "いくいく...\nいっくぅ...♥"
                         },
                         {
                             "code": 224,
@@ -2432,22 +2217,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あぁぁっいぃ♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "んんん♥"
-                            ]
+                                "Aaaah, eeh♥ Mmmnh♥"
+                            ],
+                            "_original": "あぁぁっいぃ♥\nんんん♥"
                         },
                         {
                             "code": 101,
@@ -2464,15 +2244,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁはぁ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いっくぅ...うぅぅ..."
-                            ]
+                                "Hah, hah... I'm cu～mming...unngh..."
+                            ],
+                            "_original": "はぁはぁ...\nいっくぅ...うぅぅ..."
                         },
                         {
                             "code": 231,
@@ -2512,15 +2286,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お、お姉ちゃん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ぼく...出ちゃったよ..."
-                            ]
+                                "O-Onee-chan... I...came..."
+                            ],
+                            "_original": "お、お姉ちゃん...\nぼく...出ちゃったよ..."
                         },
                         {
                             "code": 101,
@@ -2530,22 +2298,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "わ、私も..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いっちゃった...♥"
-                            ]
+                                "I-I...came too...♥"
+                            ],
+                            "_original": "わ、私も...\nいっちゃった...♥"
                         },
                         {
                             "code": 101,
@@ -2562,15 +2325,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "や、やば..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お姉ちゃん..エッチすぎる...♥"
-                            ]
+                                "O-Oh man... Onee-chan..you're way too hot...♥"
+                            ],
+                            "_original": "や、やば...\nお姉ちゃん..エッチすぎる...♥"
                         },
                         {
                             "code": 221,
@@ -2609,15 +2366,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[60]は、恥ずかしすぎる！！！！！！！"
-                            ]
+                                "\\FF[60]Th-That was so embarrassing!!!!!!!"
+                            ],
+                            "_original": "\\FF[60]は、恥ずかしすぎる！！！！！！！"
                         },
                         {
                             "code": 101,
@@ -2627,22 +2386,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]うぅぅぅぅ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いくらお願いされたからってあんなこと...！"
-                            ]
+                                "\\FF[58]Uuuugh... I can't believe I did that just because he\nasked...!"
+                            ],
+                            "_original": "\\FF[58]うぅぅぅぅ...\nいくらお願いされたからってあんなこと...！"
                         },
                         {
                             "code": 101,
@@ -2652,22 +2406,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]そりゃ私も気持ちよかったけど..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あんなことだめだよね..."
-                            ]
+                                "\\FF[58]I mean, it felt good for me too... but I really shouldn't\nhave done that..."
+                            ],
+                            "_original": "\\FF[58]そりゃ私も気持ちよかったけど...\nあんなことだめだよね..."
                         },
                         {
                             "code": 101,
@@ -2677,22 +2426,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]次、お願いされてもちゃんと断らなきゃ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "恥ずかしすぎるぅ..."
-                            ]
+                                "\\FF[58]If he asks again, I have to say no this time... It's too\nembarrassiiing..."
+                            ],
+                            "_original": "\\FF[58]次、お願いされてもちゃんと断らなきゃ...\n恥ずかしすぎるぅ..."
                         },
                         {
                             "code": 221,
@@ -2852,28 +2596,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[91]ねぇセラお姉ちゃん...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとお願いがあるんだけど..."
-                            ]
+                                "\\FF[91]Hey, Sera-onee-chan...? Could I ask you a little favor...?"
+                            ],
+                            "_original": "\\FF[91]ねぇセラお姉ちゃん...？\nちょっとお願いがあるんだけど..."
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "聞いてあげる",
-                                    "今は断る"
+                                    "Hear him out",
+                                    "Say no for now"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "聞いてあげる",
+                                "今は断る"
                             ]
                         },
                         {
@@ -2899,15 +2641,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[53]うん大丈夫だよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "どうしたの？"
-                            ]
+                                "\\FF[53]Yeah, of course! What's up?"
+                            ],
+                            "_original": "\\FF[53]うん大丈夫だよ！\nどうしたの？"
                         },
                         {
                             "code": 101,
@@ -2924,15 +2660,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[53]そ、その..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "お、お姉ちゃんの...えっと..."
-                            ]
+                                "\\FF[53]W-Well... Y-Your... um..."
+                            ],
+                            "_original": "\\FF[53]そ、その...\nお、お姉ちゃんの...えっと..."
                         },
                         {
                             "code": 101,
@@ -2942,22 +2672,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[91]なんだろ？遠慮なくいってね！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "私にできることなら何でもしてあげるよ！"
-                            ]
+                                "\\FF[91]What is it? Don't be shy! If it's something I can do, I'll\ndo it for you!"
+                            ],
+                            "_original": "\\FF[91]なんだろ？遠慮なくいってね！\n私にできることなら何でもしてあげるよ！"
                         },
                         {
                             "code": 101,
@@ -2974,15 +2699,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[91]ほ、ほんと？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それじゃあ..."
-                            ]
+                                "\\FF[91]R-Really? In that case..."
+                            ],
+                            "_original": "\\FF[91]ほ、ほんと？\nそれじゃあ..."
                         },
                         {
                             "code": 221,
@@ -3038,22 +2757,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[54]今ちょっと残ってるお仕事しなきゃいけなくて..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "時間のかかっちゃうお願いかな？"
-                            ]
+                                "\\FF[54]I've still got a little work to finish up right now... Is it\nsomething that'll take a while?"
+                            ],
+                            "_original": "\\FF[54]今ちょっと残ってるお仕事しなきゃいけなくて...\n時間のかかっちゃうお願いかな？"
                         },
                         {
                             "code": 101,
@@ -3070,15 +2784,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[54]あ、あぁそうなんだ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ううん気にしないで！お仕事頑張って！"
-                            ]
+                                "\\FF[54]O-Oh, I see! No, don't worry about it! Good luck with work!"
+                            ],
+                            "_original": "\\FF[54]あ、あぁそうなんだ！\nううん気にしないで！お仕事頑張って！"
                         },
                         {
                             "code": 250,
@@ -3107,15 +2815,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[54]...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "なんだったんだろ..."
-                            ]
+                                "\\FF[54]...? I wonder what he wanted..."
+                            ],
+                            "_original": "\\FF[54]...？\nなんだったんだろ..."
                         },
                         {
                             "code": 0,
@@ -3186,22 +2888,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]次、お願いされてもちゃんと断らなきゃ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "恥ずかしすぎるぅ..."
-                            ]
+                                "\\FF[58]Next time they ask, I've gotta actually say no... It's way\ntoo embarrassing～..."
+                            ],
+                            "_original": "\\FF[58]次、お願いされてもちゃんと断らなきゃ...\n恥ずかしすぎるぅ..."
                         },
                         {
                             "code": 0,
@@ -3279,22 +2976,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]ふぅ...疲れた..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "やっぱり男の人は怖いなぁ..."
-                            ]
+                                "\\FF[58]Whew...I'm beat... Men really do scare me..."
+                            ],
+                            "_original": "\\FF[58]ふぅ...疲れた...\nやっぱり男の人は怖いなぁ..."
                         },
                         {
                             "code": 101,
@@ -3304,22 +2996,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]それにしても..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あれからあの子、お願いしてこないなぁ..."
-                            ]
+                                "\\FF[58]Still... he hasn't asked me again since then..."
+                            ],
+                            "_original": "\\FF[58]それにしても...\nあれからあの子、お願いしてこないなぁ..."
                         },
                         {
                             "code": 101,
@@ -3329,22 +3016,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[60]い、いや！絶対そっちのほうがいいんだけど！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "なんか...意外だなぁ..."
-                            ]
+                                "\\FF[60]N-no! That's definitely for the best! I'm just...a little\nsurprised..."
+                            ],
+                            "_original": "\\FF[60]い、いや！絶対そっちのほうがいいんだけど！\nなんか...意外だなぁ..."
                         },
                         {
                             "code": 101,
@@ -3354,15 +3036,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]実は私...あんまり魅力ないのかな...？"
-                            ]
+                                "\\FF[58]Maybe I'm...not all that attractive after all...?"
+                            ],
+                            "_original": "\\FF[58]実は私...あんまり魅力ないのかな...？"
                         },
                         {
                             "code": 250,
@@ -3400,15 +3084,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[57]もしもしセラお姉ちゃん？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今日もお話ししよ！"
-                            ]
+                                "\\FF[57]Hello, Sera-onee-chan? Let's chat again today!"
+                            ],
+                            "_original": "\\FF[57]もしもしセラお姉ちゃん？\n今日もお話ししよ！"
                         },
                         {
                             "code": 101,
@@ -3418,22 +3096,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[57]う、うん！こんばんは！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今日も話そっか！"
-                            ]
+                                "\\FF[57]Y-yeah! Good evening! Let's talk!"
+                            ],
+                            "_original": "\\FF[57]う、うん！こんばんは！\n今日も話そっか！"
                         },
                         {
                             "code": 221,
@@ -3460,22 +3133,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]そっかそっか学校でそんなことが..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いいなぁ私も学生に戻りたいかも..."
-                            ]
+                                "\\FF[53]Oh, I see. So that happened at school... Sounds nice. Maybe\nI'd like to be a student again..."
+                            ],
+                            "_original": "\\FF[53]そっかそっか学校でそんなことが...\nいいなぁ私も学生に戻りたいかも..."
                         },
                         {
                             "code": 101,
@@ -3492,8 +3160,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[53]セラお姉ちゃんが同じ学校だったらよかったのになぁ..."
-                            ]
+                                "\\FF[53]I wish you went to my school, Sera-onee-chan..."
+                            ],
+                            "_original": "\\FF[53]セラお姉ちゃんが同じ学校だったらよかったのになぁ..."
                         },
                         {
                             "code": 101,
@@ -3503,65 +3172,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[51]え？何か言った？"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                ""
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\FF[51]う、ううん何でもないよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "...ねぇお姉ちゃん...こないだのことなんだけど..."
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "セラ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\FF[52]え...あ、あぁこの前のこと...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ど、どうしたの...？"
-                            ]
+                                "\\FF[51]Huh? Did you say something?"
+                            ],
+                            "_original": "\\FF[51]え？何か言った？"
                         },
                         {
                             "code": 101,
@@ -3578,15 +3199,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[52]じ、実はあの後..."
-                            ]
+                                "\\FF[51]N-no, nothing! ...Hey, onee-chan...about the other day..."
+                            ],
+                            "_original": "\\FF[51]う、ううん何でもないよ！\n...ねぇお姉ちゃん...こないだのことなんだけど..."
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お姉ちゃんのこと思い出してずっとオナニーしてたんだけど..."
-                            ]
+                                "\\FF[52]Huh...o-oh, the other day...? W-what about it...?"
+                            ],
+                            "_original": "\\FF[52]え...あ、あぁこの前のこと...？\nど、どうしたの...？"
                         },
                         {
                             "code": 101,
@@ -3603,28 +3238,45 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[52]また...一緒にしてほしいなって..."
+                                "\\FF[52]A-actually, after that... I kept jerking off thinking about\nyou, onee-chan..."
+                            ],
+                            "_original": "\\FF[52]じ、実はあの後...\nお姉ちゃんのこと思い出してずっとオナニーしてたんだけど..."
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                ""
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "思っちゃって...その..."
-                            ]
+                                "\\FF[52]And I...started wishing we could do it together\nagain...so..."
+                            ],
+                            "_original": "\\FF[52]また...一緒にしてほしいなって...\n思っちゃって...その..."
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "してあげる",
-                                    "断る"
+                                    "Say yes",
+                                    "Turn him down"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "してあげる",
+                                "断る"
                             ]
                         },
                         {
@@ -3643,15 +3295,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[58]ま、また見たく...なっちゃったの...？"
-                            ]
+                                "\\FF[58]Y-you wanna...see me again...?"
+                            ],
+                            "_original": "\\FF[58]ま、また見たく...なっちゃったの...？"
                         },
                         {
                             "code": 101,
@@ -3668,15 +3322,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[58]う、うん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "一回だけって言ったけど...どうしても..."
-                            ]
+                                "\\FF[58]Y-yeah... I know I said just once, but...I can't help it..."
+                            ],
+                            "_original": "\\FF[58]う、うん...\n一回だけって言ったけど...どうしても..."
                         },
                         {
                             "code": 101,
@@ -3686,22 +3334,17 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[94]よかった..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "魅力がなかったわけじゃないんだ..."
-                            ]
+                                "\\FF[94]What a relief... So it's not that I'm unattractive..."
+                            ],
+                            "_original": "\\FF[94]よかった...\n魅力がなかったわけじゃないんだ..."
                         },
                         {
                             "code": 101,
@@ -3718,15 +3361,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[94]え...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "お姉ちゃん今何か言った...？"
-                            ]
+                                "\\FF[94]Huh...? Did you just say something, onee-chan...?"
+                            ],
+                            "_original": "\\FF[94]え...？\nお姉ちゃん今何か言った...？"
                         },
                         {
                             "code": 101,
@@ -3736,22 +3373,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[52]う、ううん何でもないよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "う、うん...すっごく恥ずかしいけど...もう一回だけ..."
-                            ]
+                                "\\FF[52]N-no, nothing! Y-yeah...it's really embarrassing, but...just\none more time..."
+                            ],
+                            "_original": "\\FF[52]う、ううん何でもないよ！\nう、うん...すっごく恥ずかしいけど...もう一回だけ..."
                         },
                         {
                             "code": 221,
@@ -3799,22 +3431,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[68]だ、だめだよ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "あんなこと...一回だけっていったでしょ...？"
-                            ]
+                                "\\FF[68]W-we can't... We said we'd only do that once, remember...?"
+                            ],
+                            "_original": "\\FF[68]だ、だめだよ...\nあんなこと...一回だけっていったでしょ...？"
                         },
                         {
                             "code": 101,
@@ -3831,15 +3458,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[68]う、うん...そうだよね..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ご、ごめんね！今日は先に落ちるね！おやすみ！"
-                            ]
+                                "\\FF[68]Y-yeah...you're right... S-sorry! I'll log off first\ntonight! Good night!"
+                            ],
+                            "_original": "\\FF[68]う、うん...そうだよね...\nご、ごめんね！今日は先に落ちるね！おやすみ！"
                         },
                         {
                             "code": 250,
@@ -3861,8 +3482,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -3995,15 +3617,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ、はぁ...！！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "や、やっぱりエッチすぎる...！"
-                            ]
+                                "Hah, hah...!! Y-you really are too sexy...!"
+                            ],
+                            "_original": "はぁ、はぁ...！！\nや、やっぱりエッチすぎる...！"
                         },
                         {
                             "code": 101,
@@ -4013,22 +3629,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うぅ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "やっぱりすごく恥ずかしい..."
-                            ]
+                                "Ugh... This really is embarrassing..."
+                            ],
+                            "_original": "うぅ...\nやっぱりすごく恥ずかしい..."
                         },
                         {
                             "code": 101,
@@ -4038,22 +3649,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ま、まぁ魅力がないって思われるよりは..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いいのかも..."
-                            ]
+                                "W-well, I guess it's better than you not finding me\nattractive..."
+                            ],
+                            "_original": "ま、まぁ魅力がないって思われるよりは...\nいいのかも..."
                         },
                         {
                             "code": 101,
@@ -4070,15 +3676,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お、お姉ちゃん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また触ってるとこ見たい..."
-                            ]
+                                "O-Onee-chan... I wanna watch you touch yourself again..."
+                            ],
+                            "_original": "お、お姉ちゃん...\nまた触ってるとこ見たい..."
                         },
                         {
                             "code": 101,
@@ -4088,22 +3688,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "え、あ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "う、うんそうだよね見たいよね..."
-                            ]
+                                "Huh, ah... Y-yeah, of course you'd wanna see..."
+                            ],
+                            "_original": "え、あ...\nう、うんそうだよね見たいよね..."
                         },
                         {
                             "code": 101,
@@ -4113,22 +3708,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それじゃあ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また一緒に触っちゃおっか...♥"
-                            ]
+                                "In that case... wanna touch ourselves together again...?♥"
+                            ],
+                            "_original": "それじゃあ...\nまた一緒に触っちゃおっか...♥"
                         },
                         {
                             "code": 231,
@@ -4161,22 +3751,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "んんっ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "や、やば...♥"
-                            ]
+                                "Mmh...♥ O-oh wow...♥"
+                            ],
+                            "_original": "んんっ...♥\nや、やば...♥"
                         },
                         {
                             "code": 101,
@@ -4193,15 +3778,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お姉ちゃんもしかして..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もう濡れてた...？"
-                            ]
+                                "Onee-chan, were you... already wet...?"
+                            ],
+                            "_original": "お姉ちゃんもしかして...\nもう濡れてた...？"
                         },
                         {
                             "code": 101,
@@ -4211,22 +3790,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ！？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そ、そんなこと..."
-                            ]
+                                "Huh?! N-no, I wasn't..."
+                            ],
+                            "_original": "えっ！？\nそ、そんなこと..."
                         },
                         {
                             "code": 101,
@@ -4243,15 +3817,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "だってすぐ指入っちゃったし..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちょっとお汁出ちゃってたよね？"
-                            ]
+                                "But your finger slipped right in... and some of your juices\ncame out, didn't they?"
+                            ],
+                            "_original": "だってすぐ指入っちゃったし...\nちょっとお汁出ちゃってたよね？"
                         },
                         {
                             "code": 101,
@@ -4261,22 +3829,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うぅぅ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そんなとこ見ないでよぉ..."
-                            ]
+                                "Uuugh... don't look there..."
+                            ],
+                            "_original": "うぅぅ...\nそんなとこ見ないでよぉ..."
                         },
                         {
                             "code": 101,
@@ -4286,22 +3849,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "...うん実はちょっと..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "興奮してた...かも...♥"
-                            ]
+                                "...Yeah, I guess I might've been... a little turned on...♥"
+                            ],
+                            "_original": "...うん実はちょっと...\n興奮してた...かも...♥"
                         },
                         {
                             "code": 101,
@@ -4318,15 +3876,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "エッチすぎるよお姉ちゃん...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ねぇねぇ！早く中弄って！ぼくも触るから！"
-                            ]
+                                "You're too sexy, onee-chan...! Hey, c'mon! Play with\nyourself inside! I'll touch myself too!"
+                            ],
+                            "_original": "エッチすぎるよお姉ちゃん...！\nねぇねぇ！早く中弄って！ぼくも触るから！"
                         },
                         {
                             "code": 101,
@@ -4336,22 +3888,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒にしよっか...♥"
-                            ]
+                                "Okay...♥ Let's do it together...♥"
+                            ],
+                            "_original": "うん...♥\n一緒にしよっか...♥"
                         },
                         {
                             "code": 231,
@@ -4384,22 +3931,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "中...すごいぃ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごく濡れちゃってる..."
-                            ]
+                                "It feels so good inside...♥ I'm so wet..."
+                            ],
+                            "_original": "中...すごいぃ...♥\nすっごく濡れちゃってる..."
                         },
                         {
                             "code": 101,
@@ -4416,15 +3958,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うわぁ...すごい..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ほんとに...中で動いてる..."
-                            ]
+                                "Whoa... wow... Your finger's really... moving around in\nthere..."
+                            ],
+                            "_original": "うわぁ...すごい...\nほんとに...中で動いてる..."
                         },
                         {
                             "code": 101,
@@ -4434,22 +3970,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "視線がすごいなぁ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "食い入るように見てる...♥"
-                            ]
+                                "Wow, you're staring so hard...♥ You can't take your eyes off\nit...♥"
+                            ],
+                            "_original": "視線がすごいなぁ...♥\n食い入るように見てる...♥"
                         },
                         {
                             "code": 101,
@@ -4459,22 +3990,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おまんこ見るの..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そんなに好き...？"
-                            ]
+                                "Do you like looking at my pussy... that much...?"
+                            ],
+                            "_original": "おまんこ見るの...\nそんなに好き...？"
                         },
                         {
                             "code": 101,
@@ -4491,15 +4017,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "えっ...う、うん...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごくエッチだしキレイだし..."
-                            ]
+                                "Huh... Y-yeah...! It's so sexy and pretty..."
+                            ],
+                            "_original": "えっ...う、うん...！\nすっごくエッチだしキレイだし..."
                         },
                         {
                             "code": 101,
@@ -4516,15 +4036,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "なによりこんなにかわいいお姉さんのだもん！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごく興奮する！"
-                            ]
+                                "And best of all, it's yours, and you're so cute, onee-san!\nIt turns me on so much!"
+                            ],
+                            "_original": "なによりこんなにかわいいお姉さんのだもん！\nすっごく興奮する！"
                         },
                         {
                             "code": 101,
@@ -4534,22 +4048,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そ、そんな風に言われちゃうと..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私も...興奮しちゃう...♥"
-                            ]
+                                "W-when you say it like that... it turns me on too...♥"
+                            ],
+                            "_original": "そ、そんな風に言われちゃうと...\n私も...興奮しちゃう...♥"
                         },
                         {
                             "code": 101,
@@ -4566,15 +4075,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うぅぅ...お姉さん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もうぼく..."
-                            ]
+                                "Nnngh... onee-san... I'm already..."
+                            ],
+                            "_original": "うぅぅ...お姉さん...\nもうぼく..."
                         },
                         {
                             "code": 101,
@@ -4584,22 +4087,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いっちゃいそう...？♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "わたしももう...♥"
-                            ]
+                                "About to cum...?♥ I'm close too...♥"
+                            ],
+                            "_original": "いっちゃいそう...？♥\nわたしももう...♥"
                         },
                         {
                             "code": 101,
@@ -4616,15 +4114,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "また一緒にイきたい！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒にイこ？お願い！"
-                            ]
+                                "I wanna cum together again! Can we? Please!"
+                            ],
+                            "_original": "また一緒にイきたい！\n一緒にイこ？お願い！"
                         },
                         {
                             "code": 101,
@@ -4634,22 +4126,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん、私も一緒にイきたい...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いくいく...もういっちゃうよ...♥"
-                            ]
+                                "Yeah, I wanna cum with you too...♥ I'm cumming, I'm\ncumming... Here I go...♥"
+                            ],
+                            "_original": "うん、私も一緒にイきたい...♥\nいくいく...もういっちゃうよ...♥"
                         },
                         {
                             "code": 101,
@@ -4666,15 +4153,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁはぁ、いくいく"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "射精るよ...！！"
-                            ]
+                                "Hah, hah, I'm cumming, I'm cumming! I'm gonna shoot...!!"
+                            ],
+                            "_original": "はぁはぁ、いくいく\n射精るよ...！！"
                         },
                         {
                             "code": 224,
@@ -4763,22 +4244,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いぃっくぅぅ♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いっくぅぅ...♥"
-                            ]
+                                "I'm cuuumming♥ I'm cuuumming...♥"
+                            ],
+                            "_original": "いぃっくぅぅ♥\nいっくぅぅ...♥"
                         },
                         {
                             "code": 101,
@@ -4795,15 +4271,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う、あぁぁ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "す、すっごい射精てる...♥"
-                            ]
+                                "Uh, aaah... I-I'm cumming so much...♥"
+                            ],
+                            "_original": "う、あぁぁ...\nす、すっごい射精てる...♥"
                         },
                         {
                             "code": 101,
@@ -4813,22 +4283,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すっごくびくびくしてる...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "気持ちよさそう...♥"
-                            ]
+                                "You're twitching so much...♥ Looks like it feels really\ngood...♥"
+                            ],
+                            "_original": "すっごくびくびくしてる...♥\n気持ちよさそう...♥"
                         },
                         {
                             "code": 231,
@@ -4861,22 +4326,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "へっへぇ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "き、きもちいい...♥♥"
-                            ]
+                                "Heheh...♥ Th-that feels so good...♥♥"
+                            ],
+                            "_original": "へっへぇ...♥\nき、きもちいい...♥♥"
                         },
                         {
                             "code": 101,
@@ -4893,15 +4353,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ぼ、ぼくも..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "めちゃくちゃ気持ちよかった...♥"
-                            ]
+                                "M-me too... That felt so damn good...♥"
+                            ],
+                            "_original": "ぼ、ぼくも...\nめちゃくちゃ気持ちよかった...♥"
                         },
                         {
                             "code": 101,
@@ -4918,15 +4372,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ、ありがとうお姉さん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "大好き...♥"
-                            ]
+                                "Th-thanks, onee-san... I love you...♥"
+                            ],
+                            "_original": "あ、ありがとうお姉さん...\n大好き...♥"
                         },
                         {
                             "code": 101,
@@ -4936,22 +4384,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "う、うん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "わたしも...好きだよ...♥"
-                            ]
+                                "Y-yeah... I love you too...♥"
+                            ],
+                            "_original": "う、うん...\nわたしも...好きだよ...♥"
                         },
                         {
                             "code": 221,
@@ -4990,22 +4433,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]ま、またしちゃった..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ちゃんと断らなきゃって思ってたのに..！"
-                            ]
+                                "\\FF[58]I-I did it again... I'd told myself I had to say no..!"
+                            ],
+                            "_original": "\\FF[58]ま、またしちゃった...\nちゃんと断らなきゃって思ってたのに..！"
                         },
                         {
                             "code": 101,
@@ -5015,15 +4453,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[58]でも...あんな風に好きなんて言われたら..."
-                            ]
+                                "\\FF[58]But... when he tells me he loves me like that..."
+                            ],
+                            "_original": "\\FF[58]でも...あんな風に好きなんて言われたら..."
                         },
                         {
                             "code": 101,
@@ -5033,22 +4473,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[56]それに私もすごく気持ちよかったし..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "あの子も気持ちよくなってくれてたし..."
-                            ]
+                                "\\FF[56]Besides, it felt really good for me too... and he enjoyed it\ntoo..."
+                            ],
+                            "_original": "\\FF[56]それに私もすごく気持ちよかったし...\nあの子も気持ちよくなってくれてたし..."
                         },
                         {
                             "code": 101,
@@ -5058,22 +4493,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[56]また...しても..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いいかな...♥"
-                            ]
+                                "\\FF[56]Maybe it'd be okay... to do it again...♥"
+                            ],
+                            "_original": "\\FF[56]また...しても...\nいいかな...♥"
                         },
                         {
                             "code": 221,
@@ -5233,28 +4663,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[52]また...一緒にしてほしいなって..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "思っちゃって...その..."
-                            ]
+                                "\\FF[52]I was just... hoping we could do it together again... I\nmean..."
+                            ],
+                            "_original": "\\FF[52]また...一緒にしてほしいなって...\n思っちゃって...その..."
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "してあげる",
-                                    "断る"
+                                    "Do it with him",
+                                    "Turn him down"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "してあげる",
+                                "断る"
                             ]
                         },
                         {
@@ -5273,15 +4701,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[58]ま、また見たく...なっちゃったの...？"
-                            ]
+                                "\\FF[58]Y-You want to... see it again...?"
+                            ],
+                            "_original": "\\FF[58]ま、また見たく...なっちゃったの...？"
                         },
                         {
                             "code": 101,
@@ -5298,15 +4728,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[58]う、うん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "一回だけって言ったけど...どうしても..."
-                            ]
+                                "\\FF[58]Y-Yeah... I know I said just once... but I can't help it..."
+                            ],
+                            "_original": "\\FF[58]う、うん...\n一回だけって言ったけど...どうしても..."
                         },
                         {
                             "code": 101,
@@ -5316,22 +4740,17 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[94]よかった..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "魅力がなかったわけじゃないんだ..."
-                            ]
+                                "\\FF[94]What a relief... So he did find me attractive..."
+                            ],
+                            "_original": "\\FF[94]よかった...\n魅力がなかったわけじゃないんだ..."
                         },
                         {
                             "code": 101,
@@ -5348,15 +4767,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[94]え...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "お姉ちゃん今何か言った...？"
-                            ]
+                                "\\FF[94]Huh...? Did you say something, onee-chan...?"
+                            ],
+                            "_original": "\\FF[94]え...？\nお姉ちゃん今何か言った...？"
                         },
                         {
                             "code": 101,
@@ -5366,22 +4779,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[52]う、ううん何でもないよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "う、うん...すっごく恥ずかしいけど...もう一回だけ..."
-                            ]
+                                "\\FF[52]N-No, nothing! O-Okay... it's really embarrassing, but...\njust one more time..."
+                            ],
+                            "_original": "\\FF[52]う、ううん何でもないよ！\nう、うん...すっごく恥ずかしいけど...もう一回だけ..."
                         },
                         {
                             "code": 221,
@@ -5437,22 +4845,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[68]だ、だめだよ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "あんなこと...一回だけっていったでしょ...？"
-                            ]
+                                "\\FF[68]N-No, we can't... We said we'd only do that once,\nremember...?"
+                            ],
+                            "_original": "\\FF[68]だ、だめだよ...\nあんなこと...一回だけっていったでしょ...？"
                         },
                         {
                             "code": 101,
@@ -5469,15 +4872,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[68]う、うん...そうだよね..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ご、ごめんね！今日は先に落ちるね！おやすみ！"
-                            ]
+                                "\\FF[68]Y-Yeah... you're right... S-Sorry! I'll log off first\ntonight! Good night!"
+                            ],
+                            "_original": "\\FF[68]う、うん...そうだよね...\nご、ごめんね！今日は先に落ちるね！おやすみ！"
                         },
                         {
                             "code": 250,
@@ -5499,8 +4896,9 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
@@ -5578,15 +4976,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[56]また...誘ってくれるかな...♥"
-                            ]
+                                "\\FF[56]I wonder...if he'll ask me out again...♥"
+                            ],
+                            "_original": "\\FF[56]また...誘ってくれるかな...♥"
                         },
                         {
                             "code": 0,
@@ -5659,22 +5059,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "最初にあの子と通話エッチをしたのは"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どのくらい前だろう"
-                            ]
+                                "How long has it been since he and I first had phone sex?"
+                            ],
+                            "_original": "最初にあの子と通話エッチをしたのは\nどのくらい前だろう"
                         },
                         {
                             "code": 101,
@@ -5684,22 +5079,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あれから何度も一緒にオナニーをして"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お互いにお互いをおかずにし続けた"
-                            ]
+                                "Since then, we've gotten off together over and over, using\neach other as masturbation material."
+                            ],
+                            "_original": "あれから何度も一緒にオナニーをして\nお互いにお互いをおかずにし続けた"
                         },
                         {
                             "code": 101,
@@ -5709,15 +5099,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それは今日も一緒だ"
-                            ]
+                                "Today was no different."
+                            ],
+                            "_original": "それは今日も一緒だ"
                         },
                         {
                             "code": 222,
@@ -5732,22 +5124,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[25]はぁ♥はぁ♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "今日もすっごく気持ちよかった...♥"
-                            ]
+                                "\\FF[25]Hah♥ Hah♥ That felt so good again today...♥"
+                            ],
+                            "_original": "\\FF[25]はぁ♥はぁ♥\n今日もすっごく気持ちよかった...♥"
                         },
                         {
                             "code": 101,
@@ -5764,15 +5151,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[25]うん♥セラお姉ちゃんの身体、ほんとに最高♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "何回見てもエッチで飽きないもん♥"
-                            ]
+                                "\\FF[25]Yeah♥ Sera-onee-chan, your body is seriously amazing♥ No\nmatter how many times I see it, it's still so sexy. I never\nget tired of it♥"
+                            ],
+                            "_original": "\\FF[25]うん♥セラお姉ちゃんの身体、ほんとに最高♥\n何回見てもエッチで飽きないもん♥"
                         },
                         {
                             "code": 101,
@@ -5782,22 +5163,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[43]ふふふ♥ありがとうね♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "君のおちんちんもエッチで大好きだよ♥"
-                            ]
+                                "\\FF[43]Fufufu♥ Thanks♥ Your cock is so sexy too. I love it♥"
+                            ],
+                            "_original": "\\FF[43]ふふふ♥ありがとうね♥\n君のおちんちんもエッチで大好きだよ♥"
                         },
                         {
                             "code": 101,
@@ -5807,22 +5183,17 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[48]飽きないなんて言ってくれてるけど..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "でもずっとこれじゃそのうち飽きられちゃうかも..."
-                            ]
+                                "\\FF[48]He says he never gets tired of it, but... if we keep doing\nthe same thing, he might get bored with me someday..."
+                            ],
+                            "_original": "\\FF[48]飽きないなんて言ってくれてるけど...\nでもずっとこれじゃそのうち飽きられちゃうかも..."
                         },
                         {
                             "code": 101,
@@ -5832,22 +5203,17 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[48]私もこの子のオナニーずっと見ていたいし、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "何かそろそろ刺激がないとダメかも..."
-                            ]
+                                "\\FF[48]I want to keep watching him jerk off, too, so maybe it's\ntime to spice things up a little..."
+                            ],
+                            "_original": "\\FF[48]私もこの子のオナニーずっと見ていたいし、\n何かそろそろ刺激がないとダメかも..."
                         },
                         {
                             "code": 101,
@@ -5857,35 +5223,34 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[48]...もし、オフで会おうって言ったら..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "どんな反応するんだろ..."
-                            ]
+                                "\\FF[48]...What if I asked him to meet in person... How would he\nreact...?"
+                            ],
+                            "_original": "\\FF[48]...もし、オフで会おうって言ったら...\nどんな反応するんだろ..."
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "誘ってみる",
-                                    "やめておく"
+                                    "Ask him to meet in person",
+                                    "Don't ask"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘ってみる",
+                                "やめておく"
                             ]
                         },
                         {
@@ -5904,22 +5269,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[46]...ねぇ？♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ちょっとお姉さんからお願いがあるんだけど...♥"
-                            ]
+                                "\\FF[46]...Hey?♥ Your big sis has a little favor to ask...♥"
+                            ],
+                            "_original": "\\FF[46]...ねぇ？♥\nちょっとお姉さんからお願いがあるんだけど...♥"
                         },
                         {
                             "code": 101,
@@ -5936,15 +5296,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[46]お姉さんからお願い...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "もちろん何でも言ってよ！！何でも聞くよ！！"
-                            ]
+                                "\\FF[46]A favor from my big sis...? Of course! Ask me anything!!\nI'll do whatever you want!!"
+                            ],
+                            "_original": "\\FF[46]お姉さんからお願い...？\nもちろん何でも言ってよ！！何でも聞くよ！！"
                         },
                         {
                             "code": 101,
@@ -5954,22 +5308,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[46]ほんと...？♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それじゃあね？今度の土曜日にね...？"
-                            ]
+                                "\\FF[46]Really...?♥ Well, then... this Saturday...?"
+                            ],
+                            "_original": "\\FF[46]ほんと...？♥\nそれじゃあね？今度の土曜日にね...？"
                         },
                         {
                             "code": 221,
@@ -6026,22 +5375,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[28]さ、さすがに会ったりはだめ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "そんなことして実物はかわいくないとか思われたら..."
-                            ]
+                                "\\FF[28]N-No, I can't actually meet him... What if he doesn't think\nI'm cute in person...?"
+                            ],
+                            "_original": "\\FF[28]さ、さすがに会ったりはだめ...\nそんなことして実物はかわいくないとか思われたら..."
                         },
                         {
                             "code": 101,
@@ -6058,8 +5402,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[28]お姉さん？どうかした？"
-                            ]
+                                "\\FF[28]Big Sis? Is something wrong?"
+                            ],
+                            "_original": "\\FF[28]お姉さん？どうかした？"
                         },
                         {
                             "code": 101,
@@ -6069,22 +5414,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[23]う、ううん♥なんでもないよ♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それじゃあ、またしようね♥♥"
-                            ]
+                                "\\FF[23]N-No♥ It's nothing♥ Well, let's do this again sometime,\nokay?♥♥"
+                            ],
+                            "_original": "\\FF[23]う、ううん♥なんでもないよ♥\nそれじゃあ、またしようね♥♥"
                         },
                         {
                             "code": 101,
@@ -6101,15 +5441,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[23]う、うん！！♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "またね！！♥"
-                            ]
+                                "\\FF[23]Y-Yeah!!♥ See you!!♥"
+                            ],
+                            "_original": "\\FF[23]う、うん！！♥\nまたね！！♥"
                         },
                         {
                             "code": 123,
@@ -6212,22 +5546,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[72]は、初めまして...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "セラです...♥"
-                            ]
+                                "\\FF[72]N-Nice to meet you...♥ I'm Sera...♥"
+                            ],
+                            "_original": "\\FF[72]は、初めまして...♥\nセラです...♥"
                         },
                         {
                             "code": 101,
@@ -6244,15 +5573,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[72]う、うわぁ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "本物だ...めっちゃかわいい..."
-                            ]
+                                "\\FF[72]W-Wow... It's really you... You're so cute..."
+                            ],
+                            "_original": "\\FF[72]う、うわぁ...\n本物だ...めっちゃかわいい..."
                         },
                         {
                             "code": 101,
@@ -6262,22 +5585,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[73]ほんとに...？♥すっごくうれしい♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "...もしかして緊張してる？"
-                            ]
+                                "\\FF[73]Really...?♥ I'm so happy♥ ...Are you nervous, by any chance?"
+                            ],
+                            "_original": "\\FF[73]ほんとに...？♥すっごくうれしい♥\n...もしかして緊張してる？"
                         },
                         {
                             "code": 101,
@@ -6294,15 +5612,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[73]そ、そりゃしますよ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "こんなかわいい人が...あんなこと...♥"
-                            ]
+                                "\\FF[73]O-Of course I am... Someone as cute as you... doing that\nstuff...♥"
+                            ],
+                            "_original": "\\FF[73]そ、そりゃしますよ...\nこんなかわいい人が...あんなこと...♥"
                         },
                         {
                             "code": 101,
@@ -6312,22 +5624,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[73]私も恥ずかしいけど..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "興奮しちゃうなぁ♥"
-                            ]
+                                "\\FF[73]I'm embarrassed too, but... it really turns me on♥"
+                            ],
+                            "_original": "\\FF[73]私も恥ずかしいけど...\n興奮しちゃうなぁ♥"
                         },
                         {
                             "code": 101,
@@ -6337,22 +5644,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[73]じゃあ早速だけど..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私の部屋♥入っちゃおっか♥"
-                            ]
+                                "\\FF[73]So, right to it... wanna come into my room?♥ Let's go in♥"
+                            ],
+                            "_original": "\\FF[73]じゃあ早速だけど...\n私の部屋♥入っちゃおっか♥"
                         },
                         {
                             "code": 101,
@@ -6362,22 +5664,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[75]君が可愛すぎて..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私が我慢できなさそう♥"
-                            ]
+                                "\\FF[75]You're so cute... I don't think I can hold back♥"
+                            ],
+                            "_original": "\\FF[75]君が可愛すぎて...\n私が我慢できなさそう♥"
                         },
                         {
                             "code": 221,
@@ -6444,22 +5741,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ...はぁ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "もう会った時からずっと触りたくて...♥"
-                            ]
+                                "Hah... hah...♥ I've wanted to touch myself ever since I saw\nyou...♥"
+                            ],
+                            "_original": "はぁ...はぁ...♥\nもう会った時からずっと触りたくて...♥"
                         },
                         {
                             "code": 101,
@@ -6476,15 +5768,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うわぁ...通話でも見てたけど..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "すっごい濡れてる...エロすぎ...♥"
-                            ]
+                                "Wow... I've seen it on our calls, but... you're so wet...\nThat's so fucking hot...♥"
+                            ],
+                            "_original": "うわぁ...通話でも見てたけど...\nすっごい濡れてる...エロすぎ...♥"
                         },
                         {
                             "code": 101,
@@ -6494,22 +5780,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君のも勃起しまくってる...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "興奮してくれてるのうれしい♥"
-                            ]
+                                "You're so hard too...♥ I'm glad you're this turned on♥"
+                            ],
+                            "_original": "君のも勃起しまくってる...♥\n興奮してくれてるのうれしい♥"
                         },
                         {
                             "code": 101,
@@ -6526,15 +5807,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ね、ねぇもうシコりたい...！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お姉さんもしたいよね？一緒にしよ♥"
-                            ]
+                                "H-Hey, I wanna jerk off already...! You wanna touch yourself\ntoo, right, Nee-san? Let's do it together♥"
+                            ],
+                            "_original": "ね、ねぇもうシコりたい...！\nお姉さんもしたいよね？一緒にしよ♥"
                         },
                         {
                             "code": 101,
@@ -6544,22 +5819,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うんもちろん♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いつもみたいに...いっしょにオナニーしよ♥"
-                            ]
+                                "Yeah, of course♥ Let's masturbate together... just like we\nalways do♥"
+                            ],
+                            "_original": "うんもちろん♥\nいつもみたいに...いっしょにオナニーしよ♥"
                         },
                         {
                             "code": 231,
@@ -6592,22 +5862,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "イっ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "や、やば...興奮しすぎて膣内に入れただけで...♥"
-                            ]
+                                "I'm cumming...♥ O-Oh god... I'm so turned on, just slipping\nmy fingers inside...♥"
+                            ],
+                            "_original": "イっ...♥\nや、やば...興奮しすぎて膣内に入れただけで...♥"
                         },
                         {
                             "code": 101,
@@ -6624,15 +5889,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんなに興奮してたの...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ぼくとするのそんなに楽しみだった...？♥"
-                            ]
+                                "You were that turned on...? Were you really looking forward\nto doing this with me that much...?♥"
+                            ],
+                            "_original": "そんなに興奮してたの...？\nぼくとするのそんなに楽しみだった...？♥"
                         },
                         {
                             "code": 101,
@@ -6642,22 +5901,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すっごくすっごく楽しみだった♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "会うって決まった時から♥ずっと楽しみだったの♥"
-                            ]
+                                "I was really, really looking forward to it♥ Ever since we\ndecided to meet♥ I couldn't wait♥"
+                            ],
+                            "_original": "すっごくすっごく楽しみだった♥\n会うって決まった時から♥ずっと楽しみだったの♥"
                         },
                         {
                             "code": 101,
@@ -6674,15 +5928,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "そんなに楽しみにしてくれてたんだ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ぼくもずっと楽しみだったから...♥"
-                            ]
+                                "You were looking forward to it that much... I couldn't wait\neither, so...♥"
+                            ],
+                            "_original": "そんなに楽しみにしてくれてたんだ...\nぼくもずっと楽しみだったから...♥"
                         },
                         {
                             "code": 101,
@@ -6699,15 +5947,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "一緒に楽しみにしてくれて..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "一緒に気持ちよくなってくれてる♥"
-                            ]
+                                "You were just as excited as I was... and now we're both\nfeeling this good together♥"
+                            ],
+                            "_original": "一緒に楽しみにしてくれて...\n一緒に気持ちよくなってくれてる♥"
                         },
                         {
                             "code": 101,
@@ -6724,15 +5966,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "こんなの..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おちんちん興奮するにきまってる♥♥"
-                            ]
+                                "How could my dick not get all worked up over that...?♥♥"
+                            ],
+                            "_original": "こんなの...\nおちんちん興奮するにきまってる♥♥"
                         },
                         {
                             "code": 101,
@@ -6742,22 +5978,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "や、やば...♥♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "おちんちんバッキバキになってる♥"
-                            ]
+                                "O-Oh god...♥♥ Your dick's rock hard♥"
+                            ],
+                            "_original": "や、やば...♥♥\nおちんちんバッキバキになってる♥"
                         },
                         {
                             "code": 101,
@@ -6767,22 +5998,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "興奮していっぱいしこってる♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私も...おまんこいっぱい弄りたい♥♥♥"
-                            ]
+                                "You're so turned on, jerking it like that♥ I wanna... play\nwith my pussy so much too♥♥♥"
+                            ],
+                            "_original": "興奮していっぱいしこってる♥\n私も...おまんこいっぱい弄りたい♥♥♥"
                         },
                         {
                             "code": 231,
@@ -6815,22 +6041,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おぉっ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "んんっいぃ♥♥"
-                            ]
+                                "Ohh...♥ Mmm, so good♥♥"
+                            ],
+                            "_original": "おぉっ...♥\nんんっいぃ♥♥"
                         },
                         {
                             "code": 101,
@@ -6840,22 +6061,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "な、膣内やっば...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "膣内ドロドロに濡れてる♥♥"
-                            ]
+                                "I-Inside, oh god...♥ It's so slick and wet in there♥♥"
+                            ],
+                            "_original": "な、膣内やっば...♥\n膣内ドロドロに濡れてる♥♥"
                         },
                         {
                             "code": 101,
@@ -6872,15 +6088,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "すごい音してる♥♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "手の動きも激しい...♥"
-                            ]
+                                "That sound is incredible♥♥ Your hand's moving so hard\ntoo...♥"
+                            ],
+                            "_original": "すごい音してる♥♥\n手の動きも激しい...♥"
                         },
                         {
                             "code": 101,
@@ -6890,22 +6100,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "君がおちんちん激しくしこしこするから♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "そんなの見せられたら...♥"
-                            ]
+                                "It's because you're jerking your dick so hard♥ How am I\nsupposed to hold back when you show me that...?♥"
+                            ],
+                            "_original": "君がおちんちん激しくしこしこするから♥\nそんなの見せられたら...♥"
                         },
                         {
                             "code": 101,
@@ -6922,15 +6127,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ぼくだってこんな..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いっぱい濡れてて興奮してるオナニー見せられたら♥"
-                            ]
+                                "Same here... Watching you masturbate when you're this wet\nand turned on♥"
+                            ],
+                            "_original": "ぼくだってこんな...\nいっぱい濡れてて興奮してるオナニー見せられたら♥"
                         },
                         {
                             "code": 101,
@@ -6947,15 +6146,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "お互いに興奮しあってるの"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "エッチすぎるよ♥♥"
-                            ]
+                                "It's so hot how much we're turning each other on♥♥"
+                            ],
+                            "_original": "お互いに興奮しあってるの\nエッチすぎるよ♥♥"
                         },
                         {
                             "code": 101,
@@ -6965,22 +6158,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "や、やばい...またイいきそう♥♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "イきたいイきたい一緒にイこ♥♥"
-                            ]
+                                "O-Oh god... I'm gonna cum again♥♥ I wanna cum, I wanna cum!\nLet's cum together♥♥"
+                            ],
+                            "_original": "や、やばい...またイいきそう♥♥\nイきたいイきたい一緒にイこ♥♥"
                         },
                         {
                             "code": 101,
@@ -6997,15 +6185,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "うん僕もイきたい♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "イく♥僕もイく♥♥"
-                            ]
+                                "Yeah, I wanna cum too♥ I'm cumming♥ I'm cumming too♥♥"
+                            ],
+                            "_original": "うん僕もイきたい♥\nイく♥僕もイく♥♥"
                         },
                         {
                             "code": 224,
@@ -7094,22 +6276,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "おっほぉぉぉ！！♥♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "イぐイぐイっくぅ♥♥♥"
-                            ]
+                                "Ohhhhhh!!♥♥ I'm cumming, cumming, cumming～♥♥♥"
+                            ],
+                            "_original": "おっほぉぉぉ！！♥♥\nイぐイぐイっくぅ♥♥♥"
                         },
                         {
                             "code": 101,
@@ -7126,15 +6303,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "僕も射精るっ！！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "イっく！♥"
-                            ]
+                                "I'm gonna shoot too!! I'm cumming!♥"
+                            ],
+                            "_original": "僕も射精るっ！！\nイっく！♥"
                         },
                         {
                             "code": 231,
@@ -7167,22 +6338,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ほぇ...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "いっぐ...うぅ...♥♥"
-                            ]
+                                "Hweh...♥ C-Cumming... ungh...♥♥"
+                            ],
+                            "_original": "ほぇ...♥\nいっぐ...うぅ...♥♥"
                         },
                         {
                             "code": 101,
@@ -7199,15 +6365,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "はぁ...はぁ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "き、気持ちよかった..."
-                            ]
+                                "Hah... hah... Th-That felt so good..."
+                            ],
+                            "_original": "はぁ...はぁ...\nき、気持ちよかった..."
                         },
                         {
                             "code": 101,
@@ -7224,15 +6384,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "せ、セラさん？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "大丈夫ですか？"
-                            ]
+                                "S-Sera-san? Are you okay?"
+                            ],
+                            "_original": "せ、セラさん？\n大丈夫ですか？"
                         },
                         {
                             "code": 101,
@@ -7242,22 +6396,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あ...へぇ...♥♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ず、ずっと...イってるぅ...♥♥"
-                            ]
+                                "Ah... hehh...♥♥ I-I'm... still cumming～...♥♥"
+                            ],
+                            "_original": "あ...へぇ...♥♥\nず、ずっと...イってるぅ...♥♥"
                         },
                         {
                             "code": 221,
@@ -7296,22 +6445,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[48]ご、ごめんね...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "気持ちよすぎてちょっと意識が...♥"
-                            ]
+                                "\\FF[48]S-Sorry... It felt so good I kinda went blank for a\nsecond...♥"
+                            ],
+                            "_original": "\\FF[48]ご、ごめんね...？\n気持ちよすぎてちょっと意識が...♥"
                         },
                         {
                             "code": 101,
@@ -7321,22 +6465,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[48]エロすぎですよセラさん..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ぼくも気絶するかと思いましたもん..."
-                            ]
+                                "\\FF[48]You're way too hot, Sera-san... I thought I was gonna pass\nout too..."
+                            ],
+                            "_original": "\\FF[48]エロすぎですよセラさん...\nぼくも気絶するかと思いましたもん..."
                         },
                         {
                             "code": 101,
@@ -7346,22 +6485,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[44]ふふふ♥満足してもらえたならよかった♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "でもお姉ちゃんとは呼んでくれないんだね？"
-                            ]
+                                "\\FF[44]Fufufu♥ I'm glad you enjoyed it♥ But you won't call me\nonee-chan, huh?"
+                            ],
+                            "_original": "\\FF[44]ふふふ♥満足してもらえたならよかった♥\nでもお姉ちゃんとは呼んでくれないんだね？"
                         },
                         {
                             "code": 101,
@@ -7378,15 +6512,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[43]えっ...い、いやあの..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "さすがに直接は恥ずかしくて..."
-                            ]
+                                "\\FF[43]Huh... n-no, I mean... it's just embarrassing to say it in\nperson..."
+                            ],
+                            "_original": "\\FF[43]えっ...い、いやあの...\nさすがに直接は恥ずかしくて..."
                         },
                         {
                             "code": 101,
@@ -7403,15 +6531,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[43]えー♥いつもみたいにお姉ちゃんって呼んでよ♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "ねぇお願い♥"
-                            ]
+                                "\\FF[43]Aww♥ Call me onee-chan like you always do♥ Please?♥"
+                            ],
+                            "_original": "\\FF[43]えー♥いつもみたいにお姉ちゃんって呼んでよ♥\nねぇお願い♥"
                         },
                         {
                             "code": 101,
@@ -7428,15 +6550,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[43]う、うぅ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "せ...セラ...おねえちゃん...？"
-                            ]
+                                "\\FF[43]U-Uhh... S... Sera... onee-chan...?"
+                            ],
+                            "_original": "\\FF[43]う、うぅ...\nせ...セラ...おねえちゃん...？"
                         },
                         {
                             "code": 101,
@@ -7446,22 +6562,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[45]えへへ♥呼んでくれた♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また、一緒にしようね♥"
-                            ]
+                                "\\FF[45]Ehehe♥ You said it♥ Let's do this together again, okay?♥"
+                            ],
+                            "_original": "\\FF[45]えへへ♥呼んでくれた♥\nまた、一緒にしようね♥"
                         },
                         {
                             "code": 101,
@@ -7478,15 +6589,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[45]は、はい...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "また...したいです...♥"
-                            ]
+                                "\\FF[45]Y-Yes...♥ I'd like to... do it again...♥"
+                            ],
+                            "_original": "\\FF[45]は、はい...♥\nまた...したいです...♥"
                         },
                         {
                             "code": 221,
@@ -7648,28 +6753,34 @@
                                 0,
                                 1,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[48]やっぱりオフ会に誘ってみようかな...♥"
-                            ]
+                                "\\FF[48]Maybe I should ask him to meet up in person after all...♥"
+                            ],
+                            "_original": "\\FF[48]やっぱりオフ会に誘ってみようかな...♥"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "誘ってみる",
-                                    "やめておく"
+                                    "Ask him to meet in person",
+                                    "Don't ask"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "誘ってみる",
+                                "やめておく"
                             ]
                         },
                         {
@@ -7688,22 +6799,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[46]...ねぇ？♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "ちょっとお姉さんからお願いがあるんだけど...♥"
-                            ]
+                                "\\FF[46]...Hey?♥ Big Sis has a little favor to ask...♥"
+                            ],
+                            "_original": "\\FF[46]...ねぇ？♥\nちょっとお姉さんからお願いがあるんだけど...♥"
                         },
                         {
                             "code": 101,
@@ -7720,15 +6826,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[46]お姉さんからお願い...？"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "もちろん何でも言ってよ！！何でも聞くよ！！"
-                            ]
+                                "\\FF[46]A favor from Big Sis...? Of course! Ask me anything!! I'll\ndo whatever you want!!"
+                            ],
+                            "_original": "\\FF[46]お姉さんからお願い...？\nもちろん何でも言ってよ！！何でも聞くよ！！"
                         },
                         {
                             "code": 101,
@@ -7738,22 +6838,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[46]ほんと...？♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それじゃあね？今度の土曜日にね...？"
-                            ]
+                                "\\FF[46]Really...?♥ Well, then... this Saturday, maybe...?"
+                            ],
+                            "_original": "\\FF[46]ほんと...？♥\nそれじゃあね？今度の土曜日にね...？"
                         },
                         {
                             "code": 221,
@@ -7809,22 +6904,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[28]さ、さすがに会ったりはだめ..."
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "そんなことして実物はかわいくないとか思われたら..."
-                            ]
+                                "\\FF[28]N-No, I can't actually meet him... What if he sees me in\nperson and doesn't think I'm cute...?"
+                            ],
+                            "_original": "\\FF[28]さ、さすがに会ったりはだめ...\nそんなことして実物はかわいくないとか思われたら..."
                         },
                         {
                             "code": 101,
@@ -7841,8 +6931,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[28]お姉さん？どうかした？"
-                            ]
+                                "\\FF[28]Big Sis? Is something wrong?"
+                            ],
+                            "_original": "\\FF[28]お姉さん？どうかした？"
                         },
                         {
                             "code": 101,
@@ -7852,22 +6943,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[23]う、ううん♥なんでもないよ♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "それじゃあ、またしようね♥♥"
-                            ]
+                                "\\FF[23]N-No♥ It's nothing♥ Well, let's do this again sometime♥♥"
+                            ],
+                            "_original": "\\FF[23]う、ううん♥なんでもないよ♥\nそれじゃあ、またしようね♥♥"
                         },
                         {
                             "code": 101,
@@ -7884,15 +6970,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\FF[23]う、うん！！♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "またね！！♥"
-                            ]
+                                "\\FF[23]Y-Yeah!!♥ See you!!♥"
+                            ],
+                            "_original": "\\FF[23]う、うん！！♥\nまたね！！♥"
                         },
                         {
                             "code": 0,
@@ -7963,22 +7043,17 @@
                                 0,
                                 0,
                                 2,
-                                "セラ"
-                            ]
+                                "Sera"
+                            ],
+                            "_original": "セラ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\FF[75]今度はエッチしようね...♥"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "次会うのが楽しみ...♥"
-                            ]
+                                "\\FF[75]Let's have sex next time, okay?...♥ I can't wait to see you\nagain...♥"
+                            ],
+                            "_original": "\\FF[75]今度はエッチしようね...♥\n次会うのが楽しみ...♥"
                         },
                         {
                             "code": 0,

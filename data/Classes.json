@@ -92,7 +92,7 @@
                 "skillId": 178
             }
         ],
-        "name": "サキュバス",
+        "name": "Succubus",
         "note": "",
         "params": [
             [
@@ -911,7 +911,10 @@
                 329,
                 332
             ]
-        ]
+        ],
+        "_original": {
+            "name": "サキュバス"
+        }
     },
     {
         "id": 2,
@@ -1030,7 +1033,7 @@
                 "skillId": 189
             }
         ],
-        "name": "娼婦",
+        "name": "Prostitute",
         "note": "",
         "params": [
             [
@@ -1849,6 +1852,9 @@
                 217,
                 219
             ]
-        ]
+        ],
+        "_original": {
+            "name": "娼婦"
+        }
     }
 ]

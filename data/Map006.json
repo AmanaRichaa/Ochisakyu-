@@ -146,8 +146,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "オチサキュ！を購入いただきありがとうございます！"
-                            ]
+                                "Thank you for purchasing Ochisakyu!"
+                            ],
+                            "_original": "オチサキュ！を購入いただきありがとうございます！"
                         },
                         {
                             "code": 101,
@@ -164,15 +165,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "このゲームはRPGツクールで制作されています"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "操作方法などはReadmeをご確認ください"
-                            ]
+                                "This game was made with RPG Maker. Please see the Readme for\ncontrols and other details."
+                            ],
+                            "_original": "このゲームはRPGツクールで制作されています\n操作方法などはReadmeをご確認ください"
                         },
                         {
                             "code": 101,
@@ -189,15 +184,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "それではオチサキュ！を"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "お楽しみください！"
-                            ]
+                                "And now, enjoy Ochisakyu!"
+                            ],
+                            "_original": "それではオチサキュ！を\nお楽しみください！"
                         },
                         {
                             "code": 221,

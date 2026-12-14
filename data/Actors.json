@@ -18,10 +18,13 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "セラ",
+        "name": "Sera",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "セラ"
+        }
     },
     {
         "id": 2,
@@ -41,9 +44,12 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "セラ",
+        "name": "Sera",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "セラ"
+        }
     }
 ]

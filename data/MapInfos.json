@@ -3,48 +3,63 @@
     {
         "id": 1,
         "expanded": false,
-        "name": "オフィス",
+        "name": "Office",
         "order": 1,
         "parentId": 0,
         "scrollX": 1081.3333333333333,
-        "scrollY": 615.3333333333334
+        "scrollY": 615.3333333333334,
+        "_original": {
+            "name": "オフィス"
+        }
     },
     {
         "id": 2,
         "expanded": true,
-        "name": "街中",
+        "name": "Town",
         "order": 2,
         "parentId": 0,
         "scrollX": 1092,
-        "scrollY": 1175.3333333333333
+        "scrollY": 1175.3333333333333,
+        "_original": {
+            "name": "街中"
+        }
     },
     {
         "id": 3,
         "expanded": true,
-        "name": "風俗ビル",
+        "name": "Brothel Building",
         "order": 4,
         "parentId": 2,
         "scrollX": 1081.3333333333333,
-        "scrollY": 615.3333333333334
+        "scrollY": 615.3333333333334,
+        "_original": {
+            "name": "風俗ビル"
+        }
     },
     {
         "id": 4,
         "expanded": false,
-        "name": "ワンルーム",
+        "name": "Studio Apartment",
         "order": 3,
         "parentId": 2,
         "scrollX": 1081.3333333333333,
-        "scrollY": 615.3333333333334
+        "scrollY": 615.3333333333334,
+        "_original": {
+            "name": "ワンルーム"
+        }
     },
     {
         "id": 5,
         "expanded": true,
-        "name": "酒場",
+        "name": "Bar",
         "order": 5,
         "parentId": 2,
         "scrollX": 1081.3333333333333,
         "scrollY": 615.3333333333334,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "酒場"
+        }
     },
     {
         "id": 6,
@@ -59,10 +74,13 @@
     {
         "id": 7,
         "expanded": false,
-        "name": "回想部屋",
+        "name": "Recollection Room",
         "order": 7,
         "parentId": 0,
         "scrollX": 1081.3333333333333,
-        "scrollY": 615.3333333333334
+        "scrollY": 615.3333333333334,
+        "_original": {
+            "name": "回想部屋"
+        }
     }
 ]
