@@ -2639,7 +2639,7 @@
               "code": 401,
               "indent": 2,
               "parameters": [
-                "\\FF[63]Full sex, got it. Please wait in that room over there."
+                "\\FF[63]Full service, got it. Please wait in that room over there."
               ],
               "_original": "\\FF[63]本番で受付ですねわかりました\nそれでは、あちらの部屋で待機お願いします"
             },
@@ -2727,7 +2727,7 @@
               "code": 401,
               "indent": 2,
               "parameters": [
-                "\\FF[63]Full sex, got it. Please wait in that room over there."
+                "\\FF[63]Full service, got it. Please wait in that room over there."
               ],
               "_original": "\\FF[63]本番で受付ですねわかりました\nそれでは、あちらの部屋で待機お願いします"
             },
@@ -3731,7 +3731,7 @@
               "code": 401,
               "indent": 0,
               "parameters": [
-                "\\FF[112]Th-Thank you for coming in..."
+                "\\FF[112]G-Good work today..."
               ],
               "_original": "\\FF[112]お、お疲れさまでした..."
             },
