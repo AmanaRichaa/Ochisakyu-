@@ -112,7 +112,7 @@
         "startX": 0,
         "startY": 0
     },
-    "currencyUnit": "Ｇ",
+    "currencyUnit": "G",
     "defeatMe": {
         "name": "Defeat1",
         "pan": 0,
@@ -395,11 +395,11 @@
         "basic": [
             "Level",
             "Lv",
-            "ＨＰ",
             "HP",
-            "ＭＰ",
+            "HP",
             "MP",
-            "ＴＰ",
+            "MP",
+            "TP",
             "TP",
             "EXP",
             "EXP"
@@ -488,7 +488,7 @@
             "enemyLoss": "%1 lost %3 %2!",
             "enemyDrain": "Drained %3 %2 from %1!",
             "enemyNoDamage": "Couldn't deal damage to %1!",
-            "enemyNoHit": "Miss!　Couldn't deal damage to %1!",
+            "enemyNoHit": "Miss! Couldn't deal damage to %1!",
             "evasion": "%1 dodged the attack!",
             "magicEvasion": "%1 nullified the spell!",
             "magicReflection": "%1 reflected the spell!",

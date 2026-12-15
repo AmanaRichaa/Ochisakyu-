@@ -84,4 +84,19 @@ var $plugins = [{
   "status": true,
   "description": "Translation update warning",
   "parameters": {}
+}, {
+  "name": "OchisakyuDisplayFix",
+  "status": true,
+  "description": "Display fix for translated Ochisakyu! (word-wrap, pagination, label fit, block wrap).",
+  "parameters": {
+    "dialogueWrap": "true",
+    "dialoguePagination": "true",
+    "widowProtection": "true",
+    "reflowExplicitNewlines": "overflowOnly",
+    "rightMargin": "4",
+    "labelFit": "true",
+    "minLabelScale": "0.75",
+    "minFontRatio": "0.60",
+    "helpBlockWrap": "true"
+  }
 }];

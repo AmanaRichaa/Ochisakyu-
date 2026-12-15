@@ -433,7 +433,7 @@
         "maxTurns": 2,
         "message1": "%1 lost balance!",
         "message2": "%1 lost balance!",
-        "message3": "%1 is off balance……",
+        "message3": "%1 is off balance...",
         "message4": "%1 regained balance!",
         "minTurns": 1,
         "motion": 1,
